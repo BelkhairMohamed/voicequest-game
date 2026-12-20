@@ -209,6 +209,12 @@ d'une seconde prononcés par de nombreux locuteurs. Le projet utilise les six co
 
 ---
 
+## Remerciements
+
+Merci à **M. Mbarek Iaousse** pour son encadrement et ses conseils tout au long de ce projet.
+
+---
+
 <div align="center">
 
 <a href="https://voicequest-estc.netlify.app/">
