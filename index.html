@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffd23f">
+<title>VoiceQuest</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231b1f3b'/><circle cx='16' cy='16' r='8' fill='%23ff5a4e'/></svg>">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header>
+  <h1>VoiceQuest</h1>
+  <nav aria-label="Mode">
+    <button id="tabGame" aria-pressed="true">Jouer</button>
+    <button id="tabTest" aria-pressed="false">Tester</button>
+  </nav>
+</header>
+
+<main>
+  <section id="game">
+    <dl class="hud">
+      <div><dt>Niveau</dt><dd id="level">1</dd></div>
+      <div><dt>Gemmes</dt><dd id="gems">0/3</dd></div>
+      <div><dt>Temps</dt><dd id="time">0:00</dd></div>
+    </dl>
+    <div class="board">
+      <canvas id="maze" aria-label="Labyrinthe"></canvas>
+      <div id="overlay"><strong id="ovTitle"></strong><p id="ovText"></p></div>
+    </div>
+  </section>
+
+  <section id="test" hidden>
+    <p class="prompt-label" id="promptLabel">Dites</p>
+    <p class="prompt" id="prompt">go</p>
+    <p class="progress" id="progress"></p>
+    <div id="results"></div>
+    <button class="plain" id="restart">Recommencer le test</button>
+  </section>
+
+  <section class="voice" aria-label="Reconnaissance vocale">
+    <p id="heard" role="status">Chargement du modèle…</p>
+    <ul id="words"></ul>
+    <button id="mic" disabled><span id="meter"></span><span id="micLabel">Activer le micro</span></button>
+  </section>
+</main>
+<script src="ml.js?v=2"></script>
+<script src="mic.js?v=2"></script>
+<script src="game.js?v=2"></script>
+</body>
+</html>
